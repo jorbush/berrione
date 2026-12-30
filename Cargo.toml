@@ -29,20 +29,20 @@ cast_precision_loss = "allow"
 [workspace.dependencies]
 berrione-core = { path = "crates/berrione-core" }
 axum = "0.8"
-base64 = "0.22"
+base64 = "0.23"
 blake3 = "1.8"
 chrono = { version = "0.4", features = ["serde"] }
 futures = "0.3"
 globset = "0.4"
 hex = "0.4"
 keyring = { version = "3.6", features = ["apple-native", "windows-native", "linux-native"] }
-md-5 = "0.10"
+md-5 = "0.11"
 rand = "0.9"
 rayon = "1.10"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-sha2 = "0.10"
+sha2 = "0.11"
 sysinfo = "0.34"
 tauri = { version = "2.5", features = [] }
 tauri-build = { version = "2.2", features = [] }
@@ -53,11 +53,11 @@ thiserror = "2.0"
 tokio = { version = "1.45", features = ["full"] }
 tokio-stream = { version = "0.1", features = ["sync"] }
 tokio-util = "0.7"
-tower-http = { version = "0.6", features = ["cors"] }
+tower-http = { version = "0.7", features = ["cors"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 trash = "5.2"
 url = "2.5"
 uuid = { version = "1.16", features = ["v4"] }
-walkdir = "2.5"
+walkdir = "3.1"
 wiremock = "0.6"
