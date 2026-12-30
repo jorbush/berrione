@@ -43,7 +43,7 @@ rayon = "1.10"
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-sha2 = "0.10"
+sha2 = "0.11"
 sysinfo = "0.34"
 tauri = { version = "2.5", features = [] }
 tauri-build = { version = "2.2", features = [] }
