@@ -284,7 +284,7 @@ mod tests {
     #[test]
     fn pkce_challenge_matches_sha256_of_verifier() {
         let (verifier, challenge) = generate_pkce_pair();
-        assert!(!verifier.is_empty());
+        assert_ne!(verifier, "");
         let expected = URL_SAFE_NO_PAD.encode(Sha256::digest(verifier.as_bytes()));
         assert_eq!(challenge, expected);
     }

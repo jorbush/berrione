@@ -194,7 +194,7 @@ mod tests {
             scan_local_root(&root, &config, &excludes, &CancellationToken::new(), |_| {})
                 .expect("scan");
 
-        assert!(warnings.is_empty());
+        assert_eq!(warnings, Vec::new());
         assert_eq!(entries.len(), 1);
         assert_eq!(entries[0].name, "keep.txt");
     }

@@ -206,11 +206,7 @@ async fn full_three_way_local_usb_and_gdrive_dedup_and_cleanup() {
         .await
         .expect("scan report");
 
-    assert!(
-        report.warnings.is_empty(),
-        "warnings: {:?}",
-        report.warnings
-    );
+    assert_eq!(report.warnings, Vec::new());
     assert_eq!(report.duplicate_group_count, 3);
     assert_eq!(report.duplicate_file_count, 7); // 3-way + 2 local/usb + 2 drive-only
 

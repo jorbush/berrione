@@ -28,7 +28,6 @@ cast_precision_loss = "allow"
 
 [workspace.dependencies]
 berrione-core = { path = "crates/berrione-core" }
-async-trait = "0.1"
 axum = "0.8"
 base64 = "0.22"
 blake3 = "1.8"
