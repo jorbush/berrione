@@ -38,13 +38,13 @@ fn is_hidden_entry(entry: &DirEntry) -> bool {
 
 #[cfg(unix)]
 #[allow(clippy::unnecessary_wraps)]
-fn extract_inode_key(meta: &std::fs::Metadata) -> Option<(u64, u64)> {
-    use std::os::unix::fs::MetadataExt;
+fn extract_inode_key(meta: &walkdir::Metadata) -> Option<(u64, u64)> {
+    use walkdir::os::unix::MetadataExt;
     Some((meta.dev(), meta.ino()))
 }
 
 #[cfg(not(unix))]
-fn extract_inode_key(_meta: &std::fs::Metadata) -> Option<(u64, u64)> {
+fn extract_inode_key(_meta: &walkdir::Metadata) -> Option<(u64, u64)> {
     None
 }
 
