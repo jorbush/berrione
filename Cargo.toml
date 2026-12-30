@@ -1,0 +1,64 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/berrione-core",
+    "crates/berrione-desktop",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Berrione Contributors"]
+rust-version = "1.85"
+
+[workspace.lints.rust]
+missing_debug_implementations = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+cast_precision_loss = "allow"
+
+[workspace.dependencies]
+berrione-core = { path = "crates/berrione-core" }
+async-trait = "0.1"
+axum = "0.8"
+base64 = "0.22"
+blake3 = "1.8"
+chrono = { version = "0.4", features = ["serde"] }
+futures = "0.3"
+globset = "0.4"
+hex = "0.4"
+keyring = { version = "3.6", features = ["apple-native", "windows-native", "linux-native"] }
+md-5 = "0.10"
+rand = "0.9"
+rayon = "1.10"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+sysinfo = "0.34"
+tauri = { version = "2.5", features = [] }
+tauri-build = { version = "2.2", features = [] }
+tauri-plugin-dialog = "2.2"
+tauri-plugin-opener = "2.2"
+tempfile = "3.19"
+thiserror = "2.0"
+tokio = { version = "1.45", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+tokio-util = "0.7"
+tower-http = { version = "0.6", features = ["cors"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+trash = "5.2"
+url = "2.5"
+uuid = { version = "1.16", features = ["v4"] }
+walkdir = "2.5"
+wiremock = "0.6"

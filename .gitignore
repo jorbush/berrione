@@ -1,0 +1,30 @@
+# Rust & Tauri
+/target
+Cargo.lock.bak
+crates/berrione-desktop/gen/schemas/
+
+# Frontend & Package Managers
+.pnpm-store/
+ui/node_modules
+ui/dist
+ui/.vite
+ui/coverage
+ui/playwright-report
+ui/test-results
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
